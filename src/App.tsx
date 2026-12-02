@@ -1,5 +1,4 @@
-import React from 'react';
-import { Book, GraduationCap, Mail, MenuIcon, Moon, Sun, X, Instagram, Twitter, Linkedin } from 'lucide-react';
+import { Book, GraduationCap, MenuIcon, Moon, Sun, X, Instagram, Twitter, Linkedin } from 'lucide-react';
 import { useState } from 'react';
 import { useTheme } from './ThemeContext';
 
@@ -88,8 +87,8 @@ function App() {
               bacharel em Teologia pelo Seminário Teológico Rev. José Manoel da Conceição (JMC, 2019), Mestre em 
               Divindade pelo Centro Presbiteriano de Pós-Graduação Andrew Jumper, cum laude (CPAJ, 2024), licenciado 
               em Filosofia pelo Centro Universitário Fatecie (UniFatecie, 2024), professor de 
-              História no Seminário Presbiteriano de Jesus e pastor da Primeira Igreja Presbiteriana de Mairiporã (2021-atual). 
-              32 anos, marido da Aniely e pai do Manuel e da Lúcia.
+              História no Seminário Presbiteriano de Jesus e pastor da Igreja Presbiteriana do Jardim América, em Goiânia. Anteriormente, pastoreou a Primeira Igreja Presbiteriana de Mairiporã. 
+              É casado com Aniely e pai de Manuel e Lúcia. Também é desenvolvedor do AliançaApp, um sistema de gestão para igrejas.
             </p>
           </div>
         </div>
@@ -100,6 +99,13 @@ function App() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-serif font-bold text-gray-900 dark:text-white mb-12 text-center">Projetos</h2>
           <div className="grid md:grid-cols-2 gap-8">
+            <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md p-8">
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-4">AliançaApp</h3>
+              <p className="text-gray-600 dark:text-gray-400 mb-4">
+                Um sistema de gestão para igrejas, desenvolvido para tornar mais simples o cuidado com membros e finanças.
+              </p>
+              <a href="https://alianca.app" target="_blank" rel="noopener noreferrer" className="text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 font-medium">Conhecer o AliançaApp →</a>
+            </div>
             {/* Cristo na Bíblia Project */}
             <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md p-8">
               <div className="flex items-center mb-4">
@@ -111,12 +117,12 @@ function App() {
                 oferecendo estudos e reflexões teológicas sobre a centralidade de Cristo na Bíblia.
               </p>
               <a 
-                href="http://cristonabiblia.weinne.teo.br" 
+                href="https://github.com/weinne/cristo-na-biblia" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 font-medium"
               >
-                Visitar projeto →
+                Ver código no GitHub →
               </a>
             </div>
 
@@ -131,12 +137,12 @@ function App() {
                 baseando-se nas categorias litúrgicas de Bryan Chapell e em uma teologia centrada no evangelho.
               </p>
               <a 
-                href="http://liturgiareformada.weinne.teo.br" 
+                href="https://github.com/weinne/liturgiareformada" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 font-medium"
               >
-                Visitar projeto →
+                Ver código no GitHub →
               </a>
             </div>
           </div>
@@ -166,12 +172,6 @@ function App() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-serif font-bold text-gray-900 dark:text-white mb-8">Contato</h2>
           <div className="flex flex-col items-center space-y-4">
-            <div className="flex items-center space-x-2">
-              <Mail className="w-5 h-5 text-gray-600 dark:text-gray-400" />
-              <a href="mailto:contato@weinne.teo.br" className="text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white">
-                contato@weinne.teo.br
-              </a>
-            </div>
             <div className="flex items-center space-x-6 mt-4">
               <a
                 href="https://instagram.com/weinne"
