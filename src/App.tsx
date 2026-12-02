@@ -1,4 +1,3 @@
-import React from 'react';
 import { Book, GraduationCap, MenuIcon, Moon, Sun, X, Instagram, Twitter, Linkedin } from 'lucide-react';
 import { useState } from 'react';
 import { useTheme } from './ThemeContext';
